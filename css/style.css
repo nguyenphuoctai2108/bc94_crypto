@@ -1,0 +1,30 @@
+/* @media screen and (max-width: 640px) {
+  .item-1 {
+    font-size: 20px;
+    background-color: blue;
+  }
+} */
+/* @media screen and (min-width: 640px) {
+  item-1 {
+    font-size: 36px;
+    color: black;
+  }
+} */
+.text-gradient {
+  background: linear-gradient(to right, #ffa7a9 4.19%, #ff5ea3 96.11%);
+  background-clip: text;
+  -webkit-background-clip: text;
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+}
+.btn-gradient {
+  background: linear-gradient(to right, #ff275b, #ff7df2);
+  color: white;
+  border-radius: 25px;
+  padding: 1rem 3rem;
+  cursor: pointer;
+}
+.platform_item > div {
+  max-width: none;
+  width: 100%;
+}
